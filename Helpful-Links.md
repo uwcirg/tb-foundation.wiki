@@ -1,0 +1,1 @@
+[Serialization Tips For ActiveModelSerializers](https://dev.to/replacem3nts/a-survey-of-rails-serializers-58l4)
